@@ -1,0 +1,11 @@
+loot/*
+!loot/.gitkeep
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+modules/smsbomb/keys.env
+build/
+dist/
+*.spec
+.DS_Store
